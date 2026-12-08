@@ -1,0 +1,371 @@
+{
+ "schema": 1,
+ "id": "cj4-predlozky",
+ "course": "cj4",
+ "courseTitle": "Čeština",
+ "lang": "cs",
+ "order": 1,
+ "version": 1,
+ "title": "Předložka, nebo předpona?",
+ "cz": "Kdy psát zvlášť a kdy dohromady",
+ "lessons": [
+  {
+   "id": "pp-dvojcata",
+   "e": "👯",
+   "art": "a1",
+   "title": "Dvojčata, která nejsou stejná",
+   "cz": "Předložka a předpona",
+   "intro": "<p><b>do lesa</b> a <b>doběhl</b> začínají stejně. Jednou se píše zvlášť, podruhé dohromady. Naučíš se je rozeznat jako stopař stopy.</p><p class=\"cz\">Asi 7 minut.</p>",
+   "ex": [
+    {
+     "t": "info",
+     "html": "<h3>Předložka = samostatné slovíčko</h3><p>Stojí <b>před věcí, zvířetem nebo člověkem</b> a píše se <b>zvlášť</b>.</p><p>🌲 <b>do lesa</b> · 🪨 <b>pod kamenem</b> · 🏞️ <b>na řece</b> · 👨 <b>s tátou</b></p><h3>Předpona = začátek slova</h3><p>Je přilepená ke slovu, nejčastěji k tomu, <b>co kdo dělá</b>. Píše se <b>dohromady</b>.</p><p>🏃 <b>doběhl</b> · 🐍 <b>podlezl</b> · 🛶 <b>odplul</b> · 🎒 <b>naložil</b></p>"
+    },
+    {
+     "t": "mc",
+     "q": "Ve spojení <b>pod kamenem</b> je „pod“…",
+     "opts": [
+      "předložka, píšu zvlášť",
+      "předpona, píšu dohromady"
+     ],
+     "a": "předložka, píšu zvlášť",
+     "why": "Kámen je věc. Před věcí stojí předložka."
+    },
+    {
+     "t": "mc",
+     "q": "Ve slově <b>podlezl</b> je „pod“…",
+     "opts": [
+      "předpona, píšu dohromady",
+      "předložka, píšu zvlášť"
+     ],
+     "a": "předpona, píšu dohromady",
+     "why": "„Lezl“ není věc ani zvíře. Je to, co někdo dělal, a „pod“ je k tomu přilepené."
+    },
+    {
+     "t": "info",
+     "html": "<h3>Trik č. 1: zeptej se</h3><p>Na předložku se ptáš <b>kam? kde? s kým?</b> a odpovědí je věc nebo zvíře:</p><p>Kam běžel? <b>do lesa</b> → předložka, zvlášť.</p><p>Na předponu se ptáš <b>co udělal?</b></p><p>Co udělal? <b>doběhl</b> → předpona, dohromady.</p>"
+    },
+    {
+     "t": "gap",
+     "s": "Ještěrka se schovala ___.",
+     "opts": [
+      "pod kámen",
+      "podkámen"
+     ],
+     "a": "pod kámen",
+     "why": "Kam se schovala? Pod kámen. Kámen je věc, takže zvlášť."
+    },
+    {
+     "t": "gap",
+     "s": "Had rychle ___ pod kořen.",
+     "opts": [
+      "zalezl",
+      "za lezl"
+     ],
+     "a": "zalezl",
+     "why": "Co udělal? Zalezl. Je to jedno slovo, takže dohromady."
+    },
+    {
+     "t": "gap",
+     "s": "Robin hodil udici ___.",
+     "opts": [
+      "do vody",
+      "dovody"
+     ],
+     "a": "do vody",
+     "why": "Kam ji hodil? Do vody. Voda je věc."
+    },
+    {
+     "t": "gap",
+     "s": "Kajak ___ až k jezu.",
+     "opts": [
+      "doplul",
+      "do plul"
+     ],
+     "a": "doplul",
+     "why": "Co kajak udělal? Doplul."
+    },
+    {
+     "t": "gap",
+     "s": "Vydra vylezla ___.",
+     "opts": [
+      "na břeh",
+      "nabřeh"
+     ],
+     "a": "na břeh"
+    },
+    {
+     "t": "gap",
+     "s": "Táta ___ batoh do auta.",
+     "opts": [
+      "naložil",
+      "na ložil"
+     ],
+     "a": "naložil"
+    }
+   ]
+  },
+  {
+   "id": "pp-trik",
+   "e": "🔍",
+   "art": "a4",
+   "title": "Trik s vloženým slovem",
+   "cz": "Vlož slovo a hned to poznáš",
+   "intro": "<p>Tohle je nejlepší trik na diktát. Funguje skoro vždycky.</p><p class=\"cz\">Asi 6 minut.</p>",
+   "ex": [
+    {
+     "t": "info",
+     "html": "<h3>Trik č. 2: vlož tam slovo</h3><p>Mezi předložku a slovo za ní můžeš vložit další slovo. Pořád to dává smysl:</p><p><b>do lesa</b> → do <b>tmavého</b> lesa ✅ → předložka, <b>zvlášť</b></p><p>U předpony to nejde, vznikne nesmysl:</p><p><b>doběhl</b> → do-<b>rychle</b>-běhl? ❌ → předpona, <b>dohromady</b></p>"
+    },
+    {
+     "t": "mc",
+     "q": "Zkus vložit slovo: <b>na řeku</b> → na <b>divokou</b> řeku. Dává to smysl?",
+     "opts": [
+      "Ano, takže předložka a zvlášť",
+      "Ne, takže předpona a dohromady"
+     ],
+     "a": "Ano, takže předložka a zvlášť"
+    },
+    {
+     "t": "mc",
+     "q": "Zkus vložit slovo: <b>odplaval</b> → od-<b>rychle</b>-plaval. Dává to smysl?",
+     "opts": [
+      "Ne, takže předpona a dohromady",
+      "Ano, takže předložka a zvlášť"
+     ],
+     "a": "Ne, takže předpona a dohromady"
+    },
+    {
+     "t": "mc",
+     "q": "Které je napsané správně?",
+     "opts": [
+      "přes potok",
+      "přespotok"
+     ],
+     "a": "přes potok",
+     "why": "Vlož slovo: přes divoký potok. Jde to, takže zvlášť."
+    },
+    {
+     "t": "mc",
+     "q": "Které je napsané správně?",
+     "opts": [
+      "přeskočil",
+      "přes kočil"
+     ],
+     "a": "přeskočil",
+     "why": "Vlož slovo: přes-rychle-kočil? Nesmysl, takže dohromady."
+    },
+    {
+     "t": "gap",
+     "s": "Sysel se schoval ___.",
+     "opts": [
+      "před liškou",
+      "předliškou"
+     ],
+     "a": "před liškou",
+     "why": "Před kým? Před liškou. Jde i „před zrzavou liškou“."
+    },
+    {
+     "t": "gap",
+     "s": "Robin ___ všechny kamarády.",
+     "opts": [
+      "předběhl",
+      "před běhl"
+     ],
+     "a": "předběhl"
+    },
+    {
+     "t": "gap",
+     "s": "Ryba se zastavila ___.",
+     "opts": [
+      "u kamene",
+      "ukamene"
+     ],
+     "a": "u kamene",
+     "why": "U čeho? U kamene. Jde i „u velkého kamene“."
+    },
+    {
+     "t": "gap",
+     "s": "Zajíc ___ do lesa.",
+     "opts": [
+      "utekl",
+      "u tekl"
+     ],
+     "a": "utekl",
+     "why": "Co udělal? Utekl. „U“ je tady přilepené."
+    },
+    {
+     "t": "gap",
+     "s": "Pstruh vyskočil ___.",
+     "opts": [
+      "z vody",
+      "zvody"
+     ],
+     "a": "z vody",
+     "why": "Odkud? Z vody. I „z“ je předložka, i když je to jediné písmenko."
+    }
+   ]
+  },
+  {
+   "id": "pp-past",
+   "e": "🪤",
+   "art": "a6",
+   "title": "Pozor, past!",
+   "cz": "Obě dvojčata v jedné větě",
+   "intro": "<p>Někdy jsou ve větě obě dvojčata vedle sebe. Na diktátu je to nejčastější past.</p><p class=\"cz\">Asi 6 minut.</p>",
+   "ex": [
+    {
+     "t": "info",
+     "html": "<h3>Stejná písmena, jiný pravopis</h3><p><b>Do</b> lesa <b>do</b>běhl.</p><p><b>Od</b> řeky <b>od</b>plul.</p><p><b>Pod</b> mostem <b>pod</b>plaval.</p><p>První je vždycky předložka (zvlášť), druhé předpona (dohromady). Než napíšeš, zkus trik s vloženým slovem.</p>"
+    },
+    {
+     "t": "gap",
+     "s": "Pod mostem ___ kajak.",
+     "opts": [
+      "podplul",
+      "pod plul"
+     ],
+     "a": "podplul"
+    },
+    {
+     "t": "gap",
+     "s": "___ odplula kachna.",
+     "opts": [
+      "Od rybníka",
+      "Odrybníka"
+     ],
+     "a": "Od rybníka",
+     "why": "Odkud? Od rybníka. Jde i „od velkého rybníka“."
+    },
+    {
+     "t": "gap",
+     "s": "Za skálou ___ slepýš.",
+     "opts": [
+      "zalezl",
+      "za lezl"
+     ],
+     "a": "zalezl"
+    },
+    {
+     "t": "gap",
+     "s": "Na kámen ___ ještěrka.",
+     "opts": [
+      "naskočila",
+      "na skočila"
+     ],
+     "a": "naskočila"
+    },
+    {
+     "t": "gap",
+     "s": "___ přeskočil srnec.",
+     "opts": [
+      "Přes potok",
+      "Přespotok"
+     ],
+     "a": "Přes potok"
+    },
+    {
+     "t": "gap",
+     "s": "Do stanu ___ brouk.",
+     "opts": [
+      "dolezl",
+      "do lezl"
+     ],
+     "a": "dolezl"
+    },
+    {
+     "t": "gap",
+     "s": "Po cestě ___ ježek.",
+     "opts": [
+      "pospíchal",
+      "po spíchal"
+     ],
+     "a": "pospíchal"
+    },
+    {
+     "t": "mc",
+     "q": "Jak to na diktátu poznáš nejrychleji?",
+     "opts": [
+      "Zkusím mezi to vložit slovo.",
+      "Podle toho, jestli je to krátké.",
+      "Napíšu to, jak to cítím."
+     ],
+     "a": "Zkusím mezi to vložit slovo.",
+     "more": "Přesně. A když si nejsi jistý, zeptej se: kam? kde? s kým? Pokud odpovědí je věc nebo zvíře, je to předložka."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "pp-diktat",
+   "e": "✍️",
+   "title": "Diktát bez diktátu",
+   "cz": "Slovo je napsané slepené. Napiš ho správně.",
+   "ex": [
+    {
+     "t": "type",
+     "s": "Robin skočil ___. (DOVODY)",
+     "a": [
+      "do vody"
+     ],
+     "why": "Kam? Do vody. Vlož slovo: do studené vody."
+    },
+    {
+     "t": "type",
+     "s": "Kajak ___ k břehu. (PŘIPLUL)",
+     "a": [
+      "připlul"
+     ],
+     "why": "Co udělal? Připlul. Slovo se vložit nedá."
+    },
+    {
+     "t": "type",
+     "s": "Ježek spí ___. (PODLISTÍM)",
+     "a": [
+      "pod listím"
+     ],
+     "why": "Kde? Pod listím. Vlož slovo: pod suchým listím."
+    },
+    {
+     "t": "type",
+     "s": "Táta ___ oheň. (ROZDĚLAL)",
+     "a": [
+      "rozdělal"
+     ],
+     "why": "Co udělal? Rozdělal."
+    },
+    {
+     "t": "type",
+     "s": "Šli jsme ___. (PŘESMOST)",
+     "a": [
+      "přes most"
+     ],
+     "why": "Kudy? Přes most. Vlož slovo: přes starý most."
+    },
+    {
+     "t": "type",
+     "s": "Had ___ do díry. (ZALEZL)",
+     "a": [
+      "zalezl"
+     ]
+    },
+    {
+     "t": "type",
+     "s": "Ryba plave ___. (UDNA)",
+     "a": [
+      "u dna"
+     ],
+     "why": "Kde? U dna. Vlož slovo: u kamenitého dna."
+    },
+    {
+     "t": "type",
+     "s": "Robin ___ rybu z vody. (VYTÁHL)",
+     "a": [
+      "vytáhl"
+     ]
+    }
+   ]
+  }
+ ]
+}

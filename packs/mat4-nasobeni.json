@@ -1,0 +1,327 @@
+{
+ "schema": 1,
+ "id": "mat4-nasobeni",
+ "course": "mat4",
+ "courseTitle": "Matematika",
+ "lang": "cs",
+ "order": 2,
+ "version": 1,
+ "title": "Násobení dvojciferným číslem",
+ "cz": "Písemně pod sebou",
+ "lessons": [
+  {
+   "id": "nas-posun",
+   "e": "↙️",
+   "art": "a1",
+   "title": "Proč se druhý řádek posouvá",
+   "cz": "Jednotky, desítky a jeden schod doleva",
+   "intro": "<p>Násobit jednociferným číslem pod sebou už umíš. Dvojciferné je skoro stejné, jen počítáš dva řádky a pak je sečteš.</p><p class=\"cz\">Asi 7 minut.</p>",
+   "ex": [
+    {
+     "t": "info",
+     "html": "<h3>23 · 12</h3><p>12 je <b>2 jednotky</b> a <b>1 desítka</b>. Proto násobím dvakrát:</p><svg class=\"vz\" viewBox=\"0 0 170 108\" role=\"img\" aria-label=\"Násobení pod sebou 23 krát 12\"><g transform=\"translate(56.0 0)\"><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"45.0\" y=\"24\" text-anchor=\"middle\">3</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"35.0\" y=\"24\" text-anchor=\"middle\">2</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"21.0\" y=\"42\" text-anchor=\"middle\">·</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"45.0\" y=\"42\" text-anchor=\"middle\">2</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"35.0\" y=\"42\" text-anchor=\"middle\">1</text><line class=\"ground\" x1=\"13.0\" y1=\"50\" x2=\"50.0\" y2=\"50\"/><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"45.0\" y=\"60\" text-anchor=\"middle\">6</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"35.0\" y=\"60\" text-anchor=\"middle\">4</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"35.0\" y=\"78\" text-anchor=\"middle\">3</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"25.0\" y=\"78\" text-anchor=\"middle\">2</text><line class=\"ground\" x1=\"13.0\" y1=\"86\" x2=\"50.0\" y2=\"86\"/><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"45.0\" y=\"96\" text-anchor=\"middle\">6</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"35.0\" y=\"96\" text-anchor=\"middle\">7</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"25.0\" y=\"96\" text-anchor=\"middle\">2</text></g></svg><p>1. řádek: 23 · <b>2</b> = 46</p><p>2. řádek: 23 · <b>1</b> = 23, ale je to <b>desítka</b>, ve skutečnosti 230. Proto ho píšu o <b>jeden schod doleva</b>.</p><p>Sečtu: 46 + 230 = <b>276</b></p>"
+    },
+    {
+     "t": "mc",
+     "q": "Proč píšu druhý řádek o jedno místo doleva?",
+     "opts": [
+      "Protože násobím desítkami a je to 10× víc.",
+      "Aby se to tam vešlo.",
+      "Protože to tak vypadá hezčí."
+     ],
+     "a": "Protože násobím desítkami a je to 10× víc."
+    },
+    {
+     "t": "num",
+     "q": "14 · 12: kolik je první řádek, 14 · 2?",
+     "form": "int",
+     "a": [
+      28
+     ]
+    },
+    {
+     "t": "num",
+     "q": "A druhý řádek, 14 · 1?",
+     "form": "int",
+     "a": [
+      14
+     ],
+     "more": "Píšeš ho o schod doleva, takže je to vlastně 140."
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 14 · 12 celkem?",
+     "form": "int",
+     "a": [
+      168
+     ],
+     "why": "Sečti 28 a 140.",
+     "lhs": "14 · 12"
+    },
+    {
+     "t": "info",
+     "html": "<h3>Postup</h3><svg class=\"vz\" viewBox=\"0 0 170 108\" role=\"img\" aria-label=\"Násobení pod sebou 32 krát 14\"><g transform=\"translate(56.0 0)\"><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"45.0\" y=\"24\" text-anchor=\"middle\">2</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"35.0\" y=\"24\" text-anchor=\"middle\">3</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"21.0\" y=\"42\" text-anchor=\"middle\">·</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"45.0\" y=\"42\" text-anchor=\"middle\">4</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"35.0\" y=\"42\" text-anchor=\"middle\">1</text><line class=\"ground\" x1=\"13.0\" y1=\"50\" x2=\"50.0\" y2=\"50\"/><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"45.0\" y=\"60\" text-anchor=\"middle\">8</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"35.0\" y=\"60\" text-anchor=\"middle\">2</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"25.0\" y=\"60\" text-anchor=\"middle\">1</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"35.0\" y=\"78\" text-anchor=\"middle\">2</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"25.0\" y=\"78\" text-anchor=\"middle\">3</text><line class=\"ground\" x1=\"13.0\" y1=\"86\" x2=\"50.0\" y2=\"86\"/><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"45.0\" y=\"96\" text-anchor=\"middle\">8</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"35.0\" y=\"96\" text-anchor=\"middle\">4</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"25.0\" y=\"96\" text-anchor=\"middle\">4</text></g></svg><p>1. Násobím <b>jednotkami</b> (4). Píšu pod čáru.</p><p>2. Násobím <b>desítkami</b> (1). Píšu o schod doleva.</p><p>3. <b>Sečtu</b> oba řádky.</p>"
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 31 · 13?",
+     "form": "int",
+     "a": [
+      403
+     ],
+     "lhs": "31 · 13"
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 21 · 24?",
+     "form": "int",
+     "a": [
+      504
+     ],
+     "lhs": "21 · 24"
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 45 · 12?",
+     "form": "int",
+     "a": [
+      540
+     ],
+     "lhs": "45 · 12"
+    }
+   ]
+  },
+  {
+   "id": "nas-prenos",
+   "e": "🎒",
+   "art": "a4",
+   "title": "Násobení s přenášením",
+   "cz": "Když něco přenáším do dalšího řádu",
+   "intro": "<p>Teď větší čísla. Přenášíš stejně jako u násobení jednociferným: co přeteče, si „neseš v batohu“ do dalšího řádu.</p><p class=\"cz\">Asi 8 minut.</p>",
+   "ex": [
+    {
+     "t": "info",
+     "html": "<h3>47 · 26: první řádek</h3><svg class=\"vz\" viewBox=\"0 0 170 72\" role=\"img\" aria-label=\"Násobení pod sebou 47 krát 26\"><g transform=\"translate(51.0 0)\"><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"55.0\" y=\"24\" text-anchor=\"middle\">7</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"45.0\" y=\"24\" text-anchor=\"middle\">4</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"31.0\" y=\"42\" text-anchor=\"middle\">·</text><text class=\"lab arrowh\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"55.0\" y=\"42\" text-anchor=\"middle\">6</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"45.0\" y=\"42\" text-anchor=\"middle\">2</text><line class=\"ground\" x1=\"13.0\" y1=\"50\" x2=\"60.0\" y2=\"50\"/><text class=\"lab arrowh\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"55.0\" y=\"60\" text-anchor=\"middle\">2</text><text class=\"lab arrowh\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"45.0\" y=\"60\" text-anchor=\"middle\">8</text><text class=\"lab arrowh\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"35.0\" y=\"60\" text-anchor=\"middle\">2</text></g></svg><p>6 · 7 = 42. Píšu 2, <b>4 nesu</b>.</p><p>6 · 4 = 24, a ty 4 z batohu: 28. Píšu 28.</p><p>První řádek: <b>282</b></p>"
+    },
+    {
+     "t": "num",
+     "q": "Druhý řádek: kolik je 47 · 2?",
+     "form": "int",
+     "a": [
+      94
+     ]
+    },
+    {
+     "t": "info",
+     "html": "<h3>47 · 26: dokončení</h3><svg class=\"vz\" viewBox=\"0 0 170 108\" role=\"img\" aria-label=\"Násobení pod sebou 47 krát 26\"><g transform=\"translate(51.0 0)\"><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"55.0\" y=\"24\" text-anchor=\"middle\">7</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"45.0\" y=\"24\" text-anchor=\"middle\">4</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"31.0\" y=\"42\" text-anchor=\"middle\">·</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"55.0\" y=\"42\" text-anchor=\"middle\">6</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"45.0\" y=\"42\" text-anchor=\"middle\">2</text><line class=\"ground\" x1=\"13.0\" y1=\"50\" x2=\"60.0\" y2=\"50\"/><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"55.0\" y=\"60\" text-anchor=\"middle\">2</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"45.0\" y=\"60\" text-anchor=\"middle\">8</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"35.0\" y=\"60\" text-anchor=\"middle\">2</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"45.0\" y=\"78\" text-anchor=\"middle\">4</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"35.0\" y=\"78\" text-anchor=\"middle\">9</text><line class=\"ground\" x1=\"13.0\" y1=\"86\" x2=\"60.0\" y2=\"86\"/><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"55.0\" y=\"96\" text-anchor=\"middle\">2</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"45.0\" y=\"96\" text-anchor=\"middle\">2</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"35.0\" y=\"96\" text-anchor=\"middle\">2</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"25.0\" y=\"96\" text-anchor=\"middle\">1</text></g></svg><p>94 píšu o schod doleva. Sečtu: 282 + 940 = <b>1222</b>.</p>"
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 24 · 15?",
+     "form": "int",
+     "a": [
+      360
+     ],
+     "lhs": "24 · 15"
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 36 · 25?",
+     "form": "int",
+     "a": [
+      900
+     ],
+     "lhs": "36 · 25"
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 64 · 37?",
+     "form": "int",
+     "a": [
+      2368
+     ],
+     "why": "1. řádek 64 · 7 = 448, 2. řádek 64 · 3 = 192 o schod doleva.",
+     "lhs": "64 · 37"
+    },
+    {
+     "t": "info",
+     "html": "<h3>Trojciferné · dvojciferné</h3><svg class=\"vz\" viewBox=\"0 0 170 108\" role=\"img\" aria-label=\"Násobení pod sebou 243 krát 32\"><g transform=\"translate(51.0 0)\"><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"55.0\" y=\"24\" text-anchor=\"middle\">3</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"45.0\" y=\"24\" text-anchor=\"middle\">4</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"35.0\" y=\"24\" text-anchor=\"middle\">2</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"31.0\" y=\"42\" text-anchor=\"middle\">·</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"55.0\" y=\"42\" text-anchor=\"middle\">2</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"45.0\" y=\"42\" text-anchor=\"middle\">3</text><line class=\"ground\" x1=\"13.0\" y1=\"50\" x2=\"60.0\" y2=\"50\"/><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"55.0\" y=\"60\" text-anchor=\"middle\">6</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"45.0\" y=\"60\" text-anchor=\"middle\">8</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"35.0\" y=\"60\" text-anchor=\"middle\">4</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"45.0\" y=\"78\" text-anchor=\"middle\">9</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"35.0\" y=\"78\" text-anchor=\"middle\">2</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"25.0\" y=\"78\" text-anchor=\"middle\">7</text><line class=\"ground\" x1=\"13.0\" y1=\"86\" x2=\"60.0\" y2=\"86\"/><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"55.0\" y=\"96\" text-anchor=\"middle\">6</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"45.0\" y=\"96\" text-anchor=\"middle\">7</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"35.0\" y=\"96\" text-anchor=\"middle\">7</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"25.0\" y=\"96\" text-anchor=\"middle\">7</text></g></svg><p>Úplně stejně, jen jsou řádky delší: 486 a 729 o schod doleva. Výsledek <b>7776</b>.</p>"
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 138 · 23?",
+     "form": "int",
+     "a": [
+      3174
+     ],
+     "lhs": "138 · 23"
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 209 · 34?",
+     "form": "int",
+     "a": [
+      7106
+     ],
+     "why": "Pozor na nulu: 4 · 0 = 0, ale přičti, co neseš v batohu z 4 · 9.",
+     "lhs": "209 · 34"
+    }
+   ]
+  },
+  {
+   "id": "nas-vyprava",
+   "e": "🗺️",
+   "art": "a6",
+   "title": "Násobení na výpravě",
+   "cz": "Odhad a slovní úlohy",
+   "intro": "<p>K čemu je násobení dvojciferným? Třeba na spočítání celé výpravy. A odhad ti řekne, jestli výsledek dává smysl.</p><p class=\"cz\">Asi 7 minut.</p>",
+   "ex": [
+    {
+     "t": "info",
+     "html": "<h3>Odhad</h3><p>48 · 21 je asi 50 · 20 = <b>1000</b>.</p><p>Když ti pak vyjde 108 nebo 10 080, hned víš, že se někde stala chyba.</p>"
+    },
+    {
+     "t": "mc",
+     "q": "Odhadni: 52 · 19 je asi…",
+     "opts": [
+      "1 000",
+      "100",
+      "10 000"
+     ],
+     "a": "1 000",
+     "why": "Zaokrouhli: 50 · 20."
+    },
+    {
+     "t": "mc",
+     "q": "Odhadni: 98 · 31 je asi…",
+     "opts": [
+      "3 000",
+      "300",
+      "30 000"
+     ],
+     "a": "3 000",
+     "why": "Zaokrouhli: 100 · 30."
+    },
+    {
+     "t": "num",
+     "q": "Na Zélandu budeme 32 dní. Kdyby Robin každý den ušel 14 km, kolik kilometrů ujde?",
+     "form": "int",
+     "a": [
+      448
+     ],
+     "why": "Spočítej 32 · 14."
+    },
+    {
+     "t": "num",
+     "q": "Půjčení kajaku stojí 45 dolarů na den. Kolik dolarů zaplatíme za 12 dní?",
+     "form": "int",
+     "a": [
+      540
+     ],
+     "why": "Spočítej 45 · 12."
+    },
+    {
+     "t": "num",
+     "q": "V jedné krabici je 24 sušenek. Na výpravu bereme 15 krabic. Kolik je to sušenek?",
+     "form": "int",
+     "a": [
+      360
+     ],
+     "why": "24 · 15."
+    },
+    {
+     "t": "num",
+     "q": "Autobus ujede za hodinu 64 km. Kolik ujede za 13 hodin?",
+     "form": "int",
+     "a": [
+      832
+     ],
+     "why": "64 · 13."
+    },
+    {
+     "t": "num",
+     "q": "Na trek jde 43 lidí a každý si vezme 12 tyčinek. Kolik tyčinek je potřeba?",
+     "form": "int",
+     "a": [
+      516
+     ],
+     "why": "43 · 12."
+    },
+    {
+     "t": "mc",
+     "q": "Jak si nejrychleji ověříš, že výsledek dává smysl?",
+     "opts": [
+      "Udělám odhad.",
+      "Spočítám to ještě dvakrát úplně stejně.",
+      "Zeptám se kamaráda."
+     ],
+     "a": "Udělám odhad."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "nas-mix",
+   "e": "🎯",
+   "title": "Násobení: trénink",
+   "cz": "Mix dvojciferného násobení",
+   "ex": [
+    {
+     "t": "num",
+     "q": "Kolik je 32 · 14?",
+     "form": "int",
+     "a": [
+      448
+     ],
+     "lhs": "32 · 14"
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 125 · 24?",
+     "form": "int",
+     "a": [
+      3000
+     ],
+     "lhs": "125 · 24"
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 156 · 43?",
+     "form": "int",
+     "a": [
+      6708
+     ],
+     "lhs": "156 · 43"
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 47 · 26?",
+     "form": "int",
+     "a": [
+      1222
+     ],
+     "lhs": "47 · 26"
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 64 · 37?",
+     "form": "int",
+     "a": [
+      2368
+     ],
+     "lhs": "64 · 37"
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 23 · 12?",
+     "form": "int",
+     "a": [
+      276
+     ],
+     "lhs": "23 · 12"
+    }
+   ]
+  }
+ ]
+}

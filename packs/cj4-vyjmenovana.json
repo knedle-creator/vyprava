@@ -1,0 +1,428 @@
+{
+ "schema": 1,
+ "id": "cj4-vyjmenovana",
+ "course": "cj4",
+ "courseTitle": "Čeština",
+ "lang": "cs",
+ "order": 2,
+ "version": 1,
+ "title": "Vyjmenovaná slova: opakování",
+ "cz": "Zoo, pasti a rodiny slov",
+ "lessons": [
+  {
+   "id": "vs-zoo",
+   "e": "🦎",
+   "art": "a5",
+   "title": "Zoo vyjmenovaných slov",
+   "cz": "Zvířata, která mají tvrdé y",
+   "intro": "<p>Pamatuješ si větu <b>Bláznivý Lev Mlsá Pizzu S Velkými Zuby</b>? To jsou písmena B L M P S V Z. Po nich se y píše jen ve vyjmenovaných slovech.</p><p class=\"cz\">Asi 6 minut.</p>",
+   "ex": [
+    {
+     "t": "info",
+     "html": "<h3>Zoo s tvrdým y</h3><p>🐂 <b>B</b>: býk, kobyla, dobytek</p><p>🐭 <b>M</b>: myš, hmyz, hlemýžď</p><p>🦇 <b>P</b>: netopýr, slepýš</p><p>🐿 <b>S</b>: sysel, sýkora, sýček</p><p>🦦 <b>V</b>: vydra, výr, vyžle</p><p>Slepýš není had. Je to ještěrka bez nohou!</p>"
+    },
+    {
+     "t": "gap",
+     "s": "Na louce hvízdá s___sel.",
+     "opts": [
+      "y",
+      "i"
+     ],
+     "a": "y",
+     "why": "Sysel je ve vyjmenovaných slovech po S."
+    },
+    {
+     "t": "gap",
+     "s": "Ve stodole běhá m___š.",
+     "opts": [
+      "y",
+      "i"
+     ],
+     "a": "y"
+    },
+    {
+     "t": "gap",
+     "s": "V jeskyni visí netop___r.",
+     "opts": [
+      "ý",
+      "í"
+     ],
+     "a": "ý",
+     "why": "Netopýr je ve vyjmenovaných slovech po P."
+    },
+    {
+     "t": "gap",
+     "s": "Pod kamenem leží slep___š.",
+     "opts": [
+      "ý",
+      "í"
+     ],
+     "a": "ý"
+    },
+    {
+     "t": "gap",
+     "s": "V lese houká v___r.",
+     "opts": [
+      "ý",
+      "í"
+     ],
+     "a": "ý",
+     "why": "Výr je sova. Je ve vyjmenovaných slovech po V."
+    },
+    {
+     "t": "gap",
+     "s": "Po poli utíká l___ška.",
+     "opts": [
+      "i",
+      "y"
+     ],
+     "a": "i",
+     "why": "Liška není ve vyjmenovaných slovech, takže měkké i."
+    },
+    {
+     "t": "gap",
+     "s": "Na pastvě stojí obrovský b___k.",
+     "opts": [
+      "ý",
+      "í"
+     ],
+     "a": "ý"
+    },
+    {
+     "t": "gap",
+     "s": "V řece se potápí v___dra.",
+     "opts": [
+      "y",
+      "i"
+     ],
+     "a": "y"
+    },
+    {
+     "t": "mc",
+     "q": "Které zvíře se píše s <b>měkkým i</b>?",
+     "opts": [
+      "bizon",
+      "býk",
+      "sýkora"
+     ],
+     "a": "bizon",
+     "why": "Bizon není ve vyjmenovaných slovech. Býk a sýkora ano."
+    }
+   ]
+  },
+  {
+   "id": "vs-pasti",
+   "e": "🪤",
+   "art": "a2",
+   "title": "Pasti: byl, nebo bil?",
+   "cz": "Slova, která zní stejně, ale znamenají něco jiného",
+   "intro": "<p>Některá slova znějí úplně stejně. Pravopis prozradí, co znamenají. Tohle jsou čtyři nejčastější pasti.</p><p class=\"cz\">Asi 7 minut.</p>",
+   "ex": [
+    {
+     "t": "info",
+     "html": "<h3>Čtyři pasti</h3><p><b>byl</b> (být, někde je) × <b>bil</b> (bít, uhodit)</p><p><b>mýt</b> (umývat vodou) × <b>mít</b> (vlastnit)</p><p><b>výr</b> (sova) × <b>vír</b> (voda, která se točí, to znáš z divoké vody!)</p><p><b>my</b> (my všichni) × <b>mi</b> (mně, komu? mi)</p>"
+    },
+    {
+     "t": "gap",
+     "s": "Robin b___l včera u řeky.",
+     "opts": [
+      "y",
+      "i"
+     ],
+     "a": "y",
+     "why": "Robin byl = někde se nacházel. To je být, takže y."
+    },
+    {
+     "t": "gap",
+     "s": "Kovář b___l kladivem do železa.",
+     "opts": [
+      "y",
+      "i"
+     ],
+     "a": "i",
+     "why": "Kovář bil = tloukl. To je bít, takže i."
+    },
+    {
+     "t": "gap",
+     "s": "Po výpravě si musím um___t ruce.",
+     "opts": [
+      "ý",
+      "í"
+     ],
+     "a": "ý",
+     "why": "Umýt = umývat vodou, takže ý."
+    },
+    {
+     "t": "gap",
+     "s": "Chci m___t vlastní kajak.",
+     "opts": [
+      "ý",
+      "í"
+     ],
+     "a": "í",
+     "why": "Mít = vlastnit, takže í."
+    },
+    {
+     "t": "gap",
+     "s": "V noci houkal v___r.",
+     "opts": [
+      "ý",
+      "í"
+     ],
+     "a": "ý",
+     "why": "Výr je sova."
+    },
+    {
+     "t": "gap",
+     "s": "Pod jezem se točí v___r.",
+     "opts": [
+      "ý",
+      "í"
+     ],
+     "a": "í",
+     "why": "Vír je točící se voda, takže í."
+    },
+    {
+     "t": "gap",
+     "s": "M___ jsme vodáci.",
+     "opts": [
+      "y",
+      "i"
+     ],
+     "a": "y",
+     "why": "My = my všichni, takže y."
+    },
+    {
+     "t": "gap",
+     "s": "Podej m___ pádlo.",
+     "opts": [
+      "y",
+      "i"
+     ],
+     "a": "i",
+     "why": "Komu? Mi (mně). Takže i."
+    },
+    {
+     "t": "mc",
+     "q": "Jak poznáš, jestli psát <b>byl</b>, nebo <b>bil</b>?",
+     "opts": [
+      "Zeptám se, jestli to znamená být, nebo bít.",
+      "Podle toho, jak to zní.",
+      "Vždycky píšu y."
+     ],
+     "a": "Zeptám se, jestli to znamená být, nebo bít."
+    }
+   ]
+  },
+  {
+   "id": "vs-rodiny",
+   "e": "👨‍👩‍👦",
+   "art": "a4",
+   "title": "Rodiny slov",
+   "cz": "Když má y myš, má ho i myška",
+   "intro": "<p>Vyjmenované slovo má rodinu: příbuzná slova. A celá rodina drží spolu a má stejné y.</p><p class=\"cz\">Asi 6 minut.</p>",
+   "ex": [
+    {
+     "t": "info",
+     "html": "<h3>Rodina drží spolu</h3><p>🐭 myš → myška, myší, myšák</p><p>🍬 žvýkat → žvýkačka</p><p>🏔️ vysoký → výška, vysočina</p><p>🧸 plyš → plyšák</p><p>⛷️ lyže → lyžař, lyžovat</p>"
+    },
+    {
+     "t": "mc",
+     "q": "Které slovo patří do rodiny slova <b>myš</b>?",
+     "opts": [
+      "myšák",
+      "mistr",
+      "miska"
+     ],
+     "a": "myšák"
+    },
+    {
+     "t": "gap",
+     "s": "Do batohu jsem dal žv___kačku.",
+     "opts": [
+      "ý",
+      "í"
+     ],
+     "a": "ý",
+     "why": "Žvýkačka je z rodiny žvýkat."
+    },
+    {
+     "t": "gap",
+     "s": "Ta hora má velkou v___šku.",
+     "opts": [
+      "ý",
+      "í"
+     ],
+     "a": "ý",
+     "why": "Výška je z rodiny vysoký."
+    },
+    {
+     "t": "gap",
+     "s": "Ségra spí s pl___šákem.",
+     "opts": [
+      "y",
+      "i"
+     ],
+     "a": "y"
+    },
+    {
+     "t": "gap",
+     "s": "Hlemýžď schoval růžky do ul___ty.",
+     "opts": [
+      "i",
+      "y"
+     ],
+     "a": "i",
+     "why": "Ulita není ve vyjmenovaných slovech. Po L se jinak píše i."
+    },
+    {
+     "t": "gap",
+     "s": "Na horách jsme potkali l___žaře.",
+     "opts": [
+      "y",
+      "i"
+     ],
+     "a": "y",
+     "why": "Lyžař je z rodiny lyže."
+    },
+    {
+     "t": "gap",
+     "s": "Kůň má na kop___tku podkovu.",
+     "opts": [
+      "ý",
+      "í"
+     ],
+     "a": "ý",
+     "why": "Kopýtko je z rodiny kopyto."
+    },
+    {
+     "t": "gap",
+     "s": "Malá s___korka sedí na krmítku.",
+     "opts": [
+      "ý",
+      "í"
+     ],
+     "a": "ý",
+     "why": "Sýkorka je z rodiny sýkora."
+    },
+    {
+     "t": "mc",
+     "q": "Které slovo se píše s <b>y</b>?",
+     "opts": [
+      "pytlík",
+      "pila",
+      "pivo"
+     ],
+     "a": "pytlík",
+     "why": "Pytlík je z rodiny pytel."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "vs-mix",
+   "e": "🎯",
+   "title": "Rychlá desítka",
+   "cz": "Mix všeho, co už umíš",
+   "ex": [
+    {
+     "t": "gap",
+     "s": "Na stole leží s___r.",
+     "opts": [
+      "ý",
+      "í"
+     ],
+     "a": "ý"
+    },
+    {
+     "t": "gap",
+     "s": "Kluci s___pali písek do kyblíku.",
+     "opts": [
+      "y",
+      "i"
+     ],
+     "a": "y"
+    },
+    {
+     "t": "gap",
+     "s": "Ráno vstáváme brz___.",
+     "opts": [
+      "y",
+      "i"
+     ],
+     "a": "y",
+     "why": "Brzy je ve vyjmenovaných slovech po Z."
+    },
+    {
+     "t": "gap",
+     "s": "Po vodě pl___ne loďka.",
+     "opts": [
+      "y",
+      "i"
+     ],
+     "a": "y",
+     "why": "Plynout je ve vyjmenovaných slovech po L."
+    },
+    {
+     "t": "gap",
+     "s": "Vlk začal v___t na měsíc.",
+     "opts": [
+      "ý",
+      "í"
+     ],
+     "a": "ý",
+     "why": "Výt je ve vyjmenovaných slovech po V."
+    },
+    {
+     "t": "gap",
+     "s": "V lese bzučí hm___z.",
+     "opts": [
+      "y",
+      "i"
+     ],
+     "a": "y"
+    },
+    {
+     "t": "gap",
+     "s": "B___dlíme v Mrsklesích.",
+     "opts": [
+      "y",
+      "i"
+     ],
+     "a": "y",
+     "why": "Bydlet je ve vyjmenovaných slovech po B."
+    },
+    {
+     "t": "gap",
+     "s": "S___n pomáhá tátovi.",
+     "opts": [
+      "y",
+      "i"
+     ],
+     "a": "y"
+    },
+    {
+     "t": "gap",
+     "s": "Ten pes je l___sý jako koleno.",
+     "opts": [
+      "y",
+      "i"
+     ],
+     "a": "y",
+     "why": "Lysý = bez chlupů. Je ve vyjmenovaných slovech po L."
+    },
+    {
+     "t": "gap",
+     "s": "Táta m___slí na ryby.",
+     "opts": [
+      "y",
+      "i"
+     ],
+     "a": "y",
+     "why": "Myslet je ve vyjmenovaných slovech po M."
+    }
+   ]
+  }
+ ]
+}

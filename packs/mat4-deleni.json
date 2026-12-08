@@ -1,0 +1,366 @@
+{
+ "schema": 1,
+ "id": "mat4-deleni",
+ "course": "mat4",
+ "courseTitle": "Matematika",
+ "lang": "cs",
+ "order": 1,
+ "version": 1,
+ "title": "Písemné dělení",
+ "cz": "Dělení jednociferným dělitelem s ocáskem",
+ "lessons": [
+  {
+   "id": "del-kousky",
+   "e": "💰",
+   "art": "a3",
+   "title": "Dělíme po kouscích",
+   "cz": "Proč se dělí zleva, číslici po číslici",
+   "intro": "<p>Velké číslo se dělí po kouscích, zleva doprava. Ukážu ti to na penězích na výpravu.</p><p class=\"cz\">Asi 7 minut.</p>",
+   "ex": [
+    {
+     "t": "info",
+     "html": "<h3>846 Kč pro 3 kamarády</h3><p>Máme <b>8 stovek</b>, <b>4 desetikoruny</b> a <b>6 korun</b>. Dělíme je mezi 3 kamarády.</p><p>1️⃣ Stovky: každý dostane <b>2 stovky</b>. Rozdali jsme 6, <b>2 stovky zbyly</b>.</p><p>2️⃣ Zbylé 2 stovky rozměníme na 20 desetikorun. S našimi 4 je to <b>24 desetikorun</b>. Každý dostane <b>8</b>. Nezbylo nic.</p><p>3️⃣ Koruny: <b>6 korun</b>, každý dostane <b>2</b>.</p><p>Každý má <b>282 Kč</b>. Přesně tohle dělá písemné dělení.</p>"
+    },
+    {
+     "t": "num",
+     "q": "6 stovek rozdělíš mezi 3 kamarády. Kolik stovek dostane každý?",
+     "form": "int",
+     "a": [
+      2
+     ],
+     "why": "Kolikrát se 3 vejde do 6?"
+    },
+    {
+     "t": "info",
+     "html": "<h3>Zápis s ocáskem</h3><p>Totéž na papíře. Pod číslem roste „ocásek“ ze zbytků:</p><svg class=\"vz\" viewBox=\"0 0 170 94\" role=\"img\" aria-label=\"Písemné dělení 846 : 3\"><g transform=\"translate(20.2 0)\"><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"17.0\" y=\"30\" text-anchor=\"middle\">8</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"27.0\" y=\"30\" text-anchor=\"middle\">4</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"37.0\" y=\"30\" text-anchor=\"middle\">6</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"54.5\" y=\"30\" text-anchor=\"middle\">:</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"66.0\" y=\"30\" text-anchor=\"middle\">3</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"77.5\" y=\"30\" text-anchor=\"middle\">=</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"89.5\" y=\"30\" text-anchor=\"middle\">2</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"99.5\" y=\"30\" text-anchor=\"middle\">8</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"109.5\" y=\"30\" text-anchor=\"middle\">2</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"17.0\" y=\"48\" text-anchor=\"middle\">2</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"27.0\" y=\"48\" text-anchor=\"middle\">4</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"27.0\" y=\"66\" text-anchor=\"middle\">0</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"37.0\" y=\"66\" text-anchor=\"middle\">6</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"37.0\" y=\"84\" text-anchor=\"middle\">0</text></g></svg><p>8 : 3 = <b>2</b>, do 8 zbývá <b>2</b>. Připíšu 4 → <b>24</b>.</p><p>24 : 3 = <b>8</b>, zbývá <b>0</b>. Připíšu 6 → <b>06</b>.</p><p>6 : 3 = <b>2</b>, zbývá <b>0</b>.</p>"
+    },
+    {
+     "t": "info",
+     "html": "<h3>Pořád dokola 4 kroky</h3><p>1. <b>Vydělím</b>: kolikrát se dělitel vejde?</p><p>2. <b>Vynásobím</b> v hlavě.</p><p>3. <b>Kolik zbývá?</b> Zbytek napíšu dolů.</p><p>4. <b>Připíšu</b> další číslici a jedu znovu.</p>"
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 96 : 3?",
+     "form": "int",
+     "a": [
+      32
+     ],
+     "why": "9 : 3 = 3, zbývá 0. Připiš 6: 6 : 3 = 2.",
+     "lhs": "96 : 3"
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 84 : 4?",
+     "form": "int",
+     "a": [
+      21
+     ],
+     "lhs": "84 : 4"
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 639 : 3?",
+     "form": "int",
+     "a": [
+      213
+     ],
+     "why": "Po číslicích: 6 : 3, pak 3 : 3, pak 9 : 3.",
+     "lhs": "639 : 3"
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 488 : 4?",
+     "form": "int",
+     "a": [
+      122
+     ],
+     "lhs": "488 : 4"
+    },
+    {
+     "t": "mc",
+     "q": "Na které straně čísla začínáš dělit?",
+     "opts": [
+      "vlevo, u největšího řádu",
+      "vpravo, u jednotek",
+      "je to jedno"
+     ],
+     "a": "vlevo, u největšího řádu",
+     "more": "U sčítání a násobení začínáš vpravo, ale dělení jde zleva. Stejně jako jsme nejdřív rozdělili stovky."
+    }
+   ]
+  },
+  {
+   "id": "del-ocasek",
+   "e": "🦎",
+   "art": "a5",
+   "title": "Ocásek krok za krokem",
+   "cz": "Zbytky, připisování a oblouček",
+   "intro": "<p>Teď přijdou čísla, kde se zbytky nesou dál. To je ten ocásek. A naučíš se, co dělat, když je první číslice moc malá.</p><p class=\"cz\">Asi 8 minut.</p>",
+   "ex": [
+    {
+     "t": "info",
+     "html": "<h3>735 : 5</h3><svg class=\"vz\" viewBox=\"0 0 170 58\" role=\"img\" aria-label=\"Písemné dělení 735 : 5\"><g transform=\"translate(20.2 0)\"><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"17.0\" y=\"30\" text-anchor=\"middle\">7</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"27.0\" y=\"30\" text-anchor=\"middle\">3</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"37.0\" y=\"30\" text-anchor=\"middle\">5</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"54.5\" y=\"30\" text-anchor=\"middle\">:</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"66.0\" y=\"30\" text-anchor=\"middle\">5</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"77.5\" y=\"30\" text-anchor=\"middle\">=</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"89.5\" y=\"30\" text-anchor=\"middle\">1</text><text class=\"lab arrowh\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"17.0\" y=\"48\" text-anchor=\"middle\">2</text><text class=\"lab arrowh\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"27.0\" y=\"48\" text-anchor=\"middle\">3</text></g></svg><p>7 : 5 = 1, do 7 zbývá <b>2</b>. Zbytek napíšu pod sedmičku a připíšu další číslici 3.</p>"
+    },
+    {
+     "t": "num",
+     "q": "Jaké číslo teď stojí v ocásku?",
+     "form": "int",
+     "a": [
+      23
+     ],
+     "why": "Zbytek 2 a připsaná trojka: 23."
+    },
+    {
+     "t": "num",
+     "q": "Kolikrát se 5 vejde do 23?",
+     "form": "int",
+     "a": [
+      4
+     ],
+     "why": "4 · 5 = 20, 5 · 5 = 25 už je moc."
+    },
+    {
+     "t": "num",
+     "q": "Kolik zbývá do 23?",
+     "form": "int",
+     "a": [
+      3
+     ],
+     "why": "4 · 5 = 20. Od 20 do 23 zbývají 3."
+    },
+    {
+     "t": "info",
+     "html": "<h3>Dokončení</h3><svg class=\"vz\" viewBox=\"0 0 170 94\" role=\"img\" aria-label=\"Písemné dělení 735 : 5\"><g transform=\"translate(20.2 0)\"><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"17.0\" y=\"30\" text-anchor=\"middle\">7</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"27.0\" y=\"30\" text-anchor=\"middle\">3</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"37.0\" y=\"30\" text-anchor=\"middle\">5</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"54.5\" y=\"30\" text-anchor=\"middle\">:</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"66.0\" y=\"30\" text-anchor=\"middle\">5</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"77.5\" y=\"30\" text-anchor=\"middle\">=</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"89.5\" y=\"30\" text-anchor=\"middle\">1</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"99.5\" y=\"30\" text-anchor=\"middle\">4</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"109.5\" y=\"30\" text-anchor=\"middle\">7</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"17.0\" y=\"48\" text-anchor=\"middle\">2</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"27.0\" y=\"48\" text-anchor=\"middle\">3</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"27.0\" y=\"66\" text-anchor=\"middle\">3</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"37.0\" y=\"66\" text-anchor=\"middle\">5</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"37.0\" y=\"84\" text-anchor=\"middle\">0</text></g></svg><p>Připíšu 5 → 35. 35 : 5 = 7, zbývá 0. Výsledek: <b>147</b>.</p>"
+    },
+    {
+     "t": "info",
+     "html": "<h3>Když je první číslice moc malá</h3><svg class=\"vz\" viewBox=\"0 0 170 76\" role=\"img\" aria-label=\"Písemné dělení 156 : 4\"><g transform=\"translate(25.2 0)\"><path class=\"ground\" fill=\"none\" d=\"M12.5 14 Q22.0 4 31.5 14\"/><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"17.0\" y=\"30\" text-anchor=\"middle\">1</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"27.0\" y=\"30\" text-anchor=\"middle\">5</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"37.0\" y=\"30\" text-anchor=\"middle\">6</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"54.5\" y=\"30\" text-anchor=\"middle\">:</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"66.0\" y=\"30\" text-anchor=\"middle\">4</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"77.5\" y=\"30\" text-anchor=\"middle\">=</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"89.5\" y=\"30\" text-anchor=\"middle\">3</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"99.5\" y=\"30\" text-anchor=\"middle\">9</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"27.0\" y=\"48\" text-anchor=\"middle\">3</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"37.0\" y=\"48\" text-anchor=\"middle\">6</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"37.0\" y=\"66\" text-anchor=\"middle\">0</text></g></svg><p>1 : 4? Čtyřka se do jedničky nevejde. Vezmu proto rovnou <b>15</b> a udělám nad ním <b>oblouček</b>. 15 : 4 = 3, zbývají 3. Připíšu 6 → 36 : 4 = 9.</p>"
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 512 : 4?",
+     "form": "int",
+     "a": [
+      128
+     ],
+     "why": "5 : 4 = 1, zbývá 1. Pak 11 : 4 = 2, zbývají 3. Pak 32 : 4 = 8.",
+     "lhs": "512 : 4"
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 2648 : 4? (Pozor na začátek.)",
+     "form": "int",
+     "a": [
+      662
+     ],
+     "why": "2 : 4 nejde, vezmi 26 s obloučkem. 26 : 4 = 6, zbývají 2.",
+     "lhs": "2648 : 4"
+    },
+    {
+     "t": "info",
+     "html": "<h3>Pozor na nulu uprostřed</h3><svg class=\"vz\" viewBox=\"0 0 170 94\" role=\"img\" aria-label=\"Písemné dělení 624 : 3\"><g transform=\"translate(20.2 0)\"><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"17.0\" y=\"30\" text-anchor=\"middle\">6</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"27.0\" y=\"30\" text-anchor=\"middle\">2</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"37.0\" y=\"30\" text-anchor=\"middle\">4</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"54.5\" y=\"30\" text-anchor=\"middle\">:</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"66.0\" y=\"30\" text-anchor=\"middle\">3</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"77.5\" y=\"30\" text-anchor=\"middle\">=</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"89.5\" y=\"30\" text-anchor=\"middle\">2</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"99.5\" y=\"30\" text-anchor=\"middle\">0</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"109.5\" y=\"30\" text-anchor=\"middle\">8</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"17.0\" y=\"48\" text-anchor=\"middle\">0</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"27.0\" y=\"48\" text-anchor=\"middle\">2</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"27.0\" y=\"66\" text-anchor=\"middle\">2</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"37.0\" y=\"66\" text-anchor=\"middle\">4</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"37.0\" y=\"84\" text-anchor=\"middle\">0</text></g></svg><p>6 : 3 = 2. Pak 2 : 3? Trojka se do dvojky nevejde, tak do výsledku napíšu <b>0</b>! Teprve pak připíšu 4 → 24 : 3 = 8. Výsledek 208, ne 28.</p>"
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 5373 : 3?",
+     "form": "int",
+     "a": [
+      1791
+     ],
+     "lhs": "5373 : 3"
+    }
+   ]
+  },
+  {
+   "id": "del-zbytek",
+   "e": "🛶",
+   "art": "a2",
+   "title": "Když něco zbyde",
+   "cz": "Zbytek, odhad a zkouška",
+   "intro": "<p>Ne vždycky to vyjde beze zbytku. A jak poznáš, že máš výsledek dobře? Uděláš odhad a zkoušku.</p><p class=\"cz\">Asi 8 minut.</p>",
+   "ex": [
+    {
+     "t": "info",
+     "html": "<h3>Zbytek</h3><svg class=\"vz\" viewBox=\"0 0 170 76\" role=\"img\" aria-label=\"Písemné dělení 47 : 3\"><g transform=\"translate(30.2 0)\"><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"17.0\" y=\"30\" text-anchor=\"middle\">4</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"27.0\" y=\"30\" text-anchor=\"middle\">7</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"44.5\" y=\"30\" text-anchor=\"middle\">:</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"56.0\" y=\"30\" text-anchor=\"middle\">3</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"67.5\" y=\"30\" text-anchor=\"middle\">=</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"79.5\" y=\"30\" text-anchor=\"middle\">1</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"89.5\" y=\"30\" text-anchor=\"middle\">5</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"17.0\" y=\"48\" text-anchor=\"middle\">1</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"27.0\" y=\"48\" text-anchor=\"middle\">7</text><text class=\"lab\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"27.0\" y=\"66\" text-anchor=\"middle\">2</text><text class=\"sub\" font-family=\"ui-monospace,Menlo,Consolas,monospace\" x=\"37.0\" y=\"66\">zb.</text></g></svg><p>47 : 3 = <b>15</b> a zbyde <b>2</b>. Píšeme: 47 : 3 = 15 (zb. 2).</p>"
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 58 : 7? Napiš výsledek bez zbytku.",
+     "form": "int",
+     "a": [
+      8
+     ],
+     "why": "Kolikrát se 7 vejde do 58? 8 · 7 = 56."
+    },
+    {
+     "t": "num",
+     "q": "A kolik zbyde?",
+     "form": "int",
+     "a": [
+      2
+     ],
+     "why": "58 − 56 = 2."
+    },
+    {
+     "t": "info",
+     "html": "<h3>Zkouška správnosti</h3><p>Výsledek vynásobím dělitelem a přičtu zbytek. Musí vyjít číslo, které jsem dělil.</p><p>47 : 3 = 15 (zb. 2)</p><p>Zkouška: 15 · 3 = 45, 45 + 2 = <b>47</b> ✅</p>"
+    },
+    {
+     "t": "mc",
+     "q": "Která zkouška ověří, že 39 : 4 = 9 (zb. 3)?",
+     "opts": [
+      "9 · 4 + 3",
+      "9 · 4 − 3",
+      "39 · 4 + 3"
+     ],
+     "a": "9 · 4 + 3",
+     "why": "Výsledek krát dělitel a přičíst zbytek."
+    },
+    {
+     "t": "info",
+     "html": "<h3>Odhad</h3><p>Než začneš počítat, zaokrouhli. 5276 : 7 je asi 4900 : 7 = 700, tedy kolem 700 a trochu víc.</p><p>Když ti pak vyjde 75 nebo 7500, víš hned, že je někde chyba.</p>"
+    },
+    {
+     "t": "mc",
+     "q": "Odhadni: 2369 : 4 je asi…",
+     "opts": [
+      "600",
+      "60",
+      "6000"
+     ],
+     "a": "600",
+     "why": "2400 : 4 = 600."
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 5276 : 7? Napiš výsledek bez zbytku.",
+     "form": "int",
+     "a": [
+      753
+     ],
+     "why": "52 : 7 = 7, zbývají 3. 37 : 7 = 5, zbývají 2. 26 : 7 = 3, zbyde 5.",
+     "lhs": "5276 : 7"
+    },
+    {
+     "t": "num",
+     "q": "A kolik zbyde?",
+     "form": "int",
+     "a": [
+      5
+     ],
+     "why": "Poslední krok: 26 : 7 = 3, 3 · 7 = 21, do 26 zbývá 5."
+    },
+    {
+     "t": "num",
+     "q": "Do raftu se vejdou 4 lidi. Na výpravu jede 30 lidí. Kolik raftů potřebují, aby jeli všichni?",
+     "form": "int",
+     "a": [
+      8
+     ],
+     "why": "30 : 4 = 7 (zb. 2). Ale 2 lidi přece nenecháš na břehu!",
+     "more": "7 raftů by nestačilo, 2 lidi by zůstali na břehu. Proto potřebují 8. Tady zbytek znamená ještě jeden raft navíc."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "del-mix",
+   "e": "🎯",
+   "title": "Dělení: trénink",
+   "cz": "Mix: s ocáskem, se zbytkem, s nulou",
+   "ex": [
+    {
+     "t": "num",
+     "q": "Kolik je 75 : 5?",
+     "form": "int",
+     "a": [
+      15
+     ],
+     "lhs": "75 : 5"
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 92 : 4?",
+     "form": "int",
+     "a": [
+      23
+     ],
+     "lhs": "92 : 4"
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 3156 : 6?",
+     "form": "int",
+     "a": [
+      526
+     ],
+     "why": "3 : 6 nejde, vezmi 31.",
+     "lhs": "3156 : 6"
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 1859 : 6? Napiš výsledek bez zbytku.",
+     "form": "int",
+     "a": [
+      309
+     ],
+     "why": "Pozor na nulu: 5 : 6 nejde, do výsledku napiš 0.",
+     "lhs": "1859 : 6"
+    },
+    {
+     "t": "num",
+     "q": "A kolik zbyde u 1859 : 6?",
+     "form": "int",
+     "a": [
+      5
+     ]
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 3418 : 5? Napiš výsledek bez zbytku.",
+     "form": "int",
+     "a": [
+      683
+     ],
+     "lhs": "3418 : 5"
+    },
+    {
+     "t": "num",
+     "q": "A kolik zbyde u 3418 : 5?",
+     "form": "int",
+     "a": [
+      3
+     ]
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 4827 : 9? Napiš výsledek bez zbytku.",
+     "form": "int",
+     "a": [
+      536
+     ],
+     "lhs": "4827 : 9"
+    },
+    {
+     "t": "num",
+     "q": "A kolik zbyde u 4827 : 9?",
+     "form": "int",
+     "a": [
+      3
+     ]
+    },
+    {
+     "t": "num",
+     "q": "Kolik je 6248 : 8?",
+     "form": "int",
+     "a": [
+      781
+     ],
+     "why": "Udělej si zkoušku: 781 · 8.",
+     "lhs": "6248 : 8"
+    }
+   ]
+  }
+ ]
+}

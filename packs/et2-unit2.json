@@ -1,0 +1,899 @@
+{
+ "schema": 1,
+ "id": "et2-unit2",
+ "course": "explore2",
+ "courseTitle": "Explore Together 2",
+ "order": 3,
+ "version": 1,
+ "title": "Unit 2: Clothes",
+ "cz": "Lekce 2: Oblečení. Co má kdo na sobě a co zrovna dělá?",
+ "people": {
+  "Max": {
+   "e": "👦",
+   "pitch": 0.9,
+   "gender": "m",
+   "voice": 1
+  },
+  "Ella": {
+   "e": "👧",
+   "pitch": 1.2,
+   "gender": "f",
+   "voice": 0
+  }
+ },
+ "lessons": [
+  {
+   "id": "u2-clothes",
+   "e": "🧣",
+   "art": "a3",
+   "title": "Clothes",
+   "cz": "Oblečení: 9 nových slov",
+   "intro": "<p>Do lekce 2 patří 9 kousků oblečení. Na Zélandu se ti budou hodit všechny: v prosinci je tam léto, ale na horách umí být zima.</p><div class=\"rule\">Když je věc <b>jedna</b>, dáme před ni <b>a</b>: <b>a</b> scarf, <b>a</b> raincoat.<br>Když je to <b>pár</b> (dvě boty, dvě rukavice), <b>a</b> tam není: sunglasses, sandals, gloves, boots, jeans.</div>",
+   "words": [
+    [
+     "🕶️",
+     "sunglasses",
+     "sluneční brýle"
+    ],
+    [
+     "🩴",
+     "sandals",
+     "sandály"
+    ],
+    [
+     "🩱",
+     "swimsuit",
+     "plavky"
+    ],
+    [
+     "👖",
+     "jeans",
+     "džíny"
+    ],
+    [
+     "🧣",
+     "scarf",
+     "šála"
+    ],
+    [
+     "🧥",
+     "raincoat",
+     "pláštěnka"
+    ],
+    [
+     "🧶",
+     "woolly hat",
+     "zimní čepice, kulich"
+    ],
+    [
+     "🧤",
+     "gloves",
+     "rukavice"
+    ],
+    [
+     "🥾",
+     "boots",
+     "boty, holínky"
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mc",
+     "q": "🕶️ Co to je?",
+     "opts": [
+      "sunglasses",
+      "sandals",
+      "scarf"
+     ],
+     "a": "sunglasses"
+    },
+    {
+     "t": "listen",
+     "say": "gloves",
+     "cz": "rukavice",
+     "opts": [
+      "gloves",
+      "jeans",
+      "boots"
+     ],
+     "a": "gloves"
+    },
+    {
+     "t": "pair",
+     "q": "Spoj obrázek s anglickým slovem.",
+     "pairs": [
+      [
+       "🧣",
+       "scarf"
+      ],
+      [
+       "🩱",
+       "swimsuit"
+      ],
+      [
+       "👖",
+       "jeans"
+      ],
+      [
+       "🥾",
+       "boots"
+      ]
+     ]
+    },
+    {
+     "t": "listen",
+     "say": "raincoat",
+     "cz": "pláštěnka",
+     "opts": [
+      "raincoat",
+      "woolly hat",
+      "sandals"
+     ],
+     "a": "raincoat"
+    },
+    {
+     "t": "mc",
+     "q": "🧶 Jak se řekne „kulich, zimní čepice“?",
+     "opts": [
+      "woolly hat",
+      "sunglasses",
+      "swimsuit"
+     ],
+     "a": "woolly hat"
+    },
+    {
+     "t": "gap",
+     "s": "It’s cold and snowy. I’m wearing ___.",
+     "opts": [
+      "gloves",
+      "sandals",
+      "a swimsuit"
+     ],
+     "a": "gloves",
+     "why": "Když je zima a sníh, co si vezmeš na ruce?"
+    },
+    {
+     "t": "gap",
+     "s": "It’s hot and sunny. I’m wearing ___.",
+     "opts": [
+      "sunglasses",
+      "a woolly hat",
+      "gloves"
+     ],
+     "a": "sunglasses"
+    },
+    {
+     "t": "gap",
+     "s": "I’m wearing ___ scarf.",
+     "opts": [
+      "a",
+      "–"
+     ],
+     "a": "a",
+     "why": "Šála je jedna věc, takže před ni patří a."
+    },
+    {
+     "t": "build",
+     "cz": "Mám na sobě džíny.",
+     "a": "I’m wearing jeans.",
+     "extra": [
+      "a",
+      "is"
+     ]
+    },
+    {
+     "t": "speak",
+     "a": "I’m wearing a raincoat."
+    }
+   ]
+  },
+  {
+   "id": "u2-wearing",
+   "e": "👕",
+   "art": "a1",
+   "title": "What’s he wearing?",
+   "cz": "Co má na sobě? He’s wearing… She’s wearing…",
+   "intro": "<p>Když chceš říct, co má někdo na sobě, použij <b>wearing</b>.</p><div class=\"rule\"><b>I’m</b> wearing… = Mám na sobě… (já)<br><b>He’s</b> wearing… = Má na sobě… (on)<br><b>She’s</b> wearing… = Má na sobě… (ona)<br><b>What’s he wearing?</b> = Co má na sobě?</div><p>Barva jde před věc, stejně jako v češtině: <b>blue jeans</b> = modré džíny.</p>",
+   "words": [
+    [
+     "❓",
+     "What’s he wearing?",
+     "Co má (on) na sobě?"
+    ],
+    [
+     "👦",
+     "He’s wearing…",
+     "Má (on) na sobě…"
+    ],
+    [
+     "👧",
+     "She’s wearing…",
+     "Má (ona) na sobě…"
+    ],
+    [
+     "🙋",
+     "I’m wearing…",
+     "Mám na sobě…"
+    ],
+    [
+     "👕",
+     "T-shirt",
+     "tričko"
+    ],
+    [
+     "🩳",
+     "shorts",
+     "kraťasy"
+    ],
+    [
+     "👖",
+     "trousers",
+     "kalhoty"
+    ],
+    [
+     "👟",
+     "shoes",
+     "boty"
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mc",
+     "q": "👦 + 🧣 Co má na sobě?",
+     "opts": [
+      "He’s wearing a scarf.",
+      "She’s wearing a scarf.",
+      "I’m wearing a scarf."
+     ],
+     "a": "He’s wearing a scarf.",
+     "why": "Je to kluk, takže He’s."
+    },
+    {
+     "t": "mc",
+     "q": "👧 + 🧥 Co má na sobě?",
+     "opts": [
+      "She’s wearing a raincoat.",
+      "He’s wearing a raincoat.",
+      "She’s wearing a swimsuit."
+     ],
+     "a": "She’s wearing a raincoat."
+    },
+    {
+     "t": "gap",
+     "s": "Look at Ella. ___ wearing yellow trousers.",
+     "opts": [
+      "She’s",
+      "He’s",
+      "I’m"
+     ],
+     "a": "She’s",
+     "why": "Ella je holka, takže She’s."
+    },
+    {
+     "t": "gap",
+     "s": "Look at me! ___ wearing a T-shirt.",
+     "opts": [
+      "I’m",
+      "She’s",
+      "He’s"
+     ],
+     "a": "I’m",
+     "why": "Když mluvíš o sobě, je to I’m."
+    },
+    {
+     "t": "gap",
+     "s": "He’s wearing ___ jeans.",
+     "opts": [
+      "blue",
+      "a blue",
+      "blues"
+     ],
+     "a": "blue",
+     "why": "Jeans jsou pár, takže bez a. A barva se nemění."
+    },
+    {
+     "t": "listen",
+     "say": "He’s wearing shorts and sandals.",
+     "cz": "Má na sobě kraťasy a sandály.",
+     "opts": [
+      "He’s wearing shorts and sandals.",
+      "He’s wearing jeans and boots.",
+      "She’s wearing a swimsuit."
+     ],
+     "a": "He’s wearing shorts and sandals."
+    },
+    {
+     "t": "build",
+     "cz": "Má na sobě žlutou pláštěnku.",
+     "a": "She’s wearing a yellow raincoat.",
+     "extra": [
+      "He’s",
+      "yellows"
+     ]
+    },
+    {
+     "t": "build",
+     "cz": "Co má na sobě?",
+     "a": "What’s he wearing?",
+     "extra": [
+      "is",
+      "wear"
+     ]
+    },
+    {
+     "t": "speak",
+     "a": "He’s wearing blue jeans."
+    },
+    {
+     "t": "speak",
+     "a": "She’s wearing a green scarf."
+    }
+   ]
+  },
+  {
+   "id": "u2-doing",
+   "e": "⛸️",
+   "art": "a5",
+   "title": "What’s she doing?",
+   "cz": "Co zrovna dělá? She’s skating.",
+   "intro": "<p>Když někdo něco dělá <b>právě teď</b>, přidáme ke slovesu <b>-ing</b>.</p><div class=\"rule\">skate → She’s <b>skating</b>. = Bruslí.<br>play football → He’s <b>playing</b> football. = Hraje fotbal.<br>jump → She’s <b>jumping</b>. = Skáče.<br><b>What’s he doing?</b> = Co (právě) dělá?</div>",
+   "words": [
+    [
+     "❓",
+     "What’s she doing?",
+     "Co (ona) dělá?"
+    ],
+    [
+     "⛸️",
+     "skating",
+     "bruslí"
+    ],
+    [
+     "⚽",
+     "playing football",
+     "hraje fotbal"
+    ],
+    [
+     "🎶",
+     "playing the recorder",
+     "hraje na flétnu"
+    ],
+    [
+     "🦘",
+     "jumping",
+     "skáče"
+    ],
+    [
+     "🏊",
+     "swimming",
+     "plave"
+    ],
+    [
+     "🏃",
+     "running",
+     "běží"
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mc",
+     "q": "⛸️ What’s she doing?",
+     "opts": [
+      "She’s skating.",
+      "She’s swimming.",
+      "She’s jumping."
+     ],
+     "a": "She’s skating.",
+     "say": "What’s she doing?"
+    },
+    {
+     "t": "mc",
+     "q": "⚽ What’s he doing?",
+     "opts": [
+      "He’s playing football.",
+      "He’s playing the recorder.",
+      "He’s skating."
+     ],
+     "a": "He’s playing football.",
+     "say": "What’s he doing?"
+    },
+    {
+     "t": "listen",
+     "say": "She’s jumping.",
+     "cz": "Skáče.",
+     "opts": [
+      "She’s jumping.",
+      "She’s running.",
+      "She’s swimming."
+     ],
+     "a": "She’s jumping."
+    },
+    {
+     "t": "type",
+     "s": "He’s ___ football.",
+     "hint": "play",
+     "a": [
+      "playing"
+     ],
+     "why": "Ke slovesu play přidej -ing."
+    },
+    {
+     "t": "type",
+     "s": "She’s ___ in the rain.",
+     "hint": "jump",
+     "a": [
+      "jumping"
+     ],
+     "why": "Ke slovesu jump přidej -ing."
+    },
+    {
+     "t": "gap",
+     "s": "Look! The dog ___ running.",
+     "opts": [
+      "is",
+      "are",
+      "am"
+     ],
+     "a": "is",
+     "why": "Pes je jeden (it), takže is. The dog is running."
+    },
+    {
+     "t": "mc",
+     "q": "Co znamená „What are you doing?“",
+     "opts": [
+      "Co děláš?",
+      "Co máš na sobě?",
+      "Kde jsi?"
+     ],
+     "a": "Co děláš?",
+     "say": "What are you doing?"
+    },
+    {
+     "t": "build",
+     "cz": "Hraje na flétnu.",
+     "a": "She’s playing the recorder.",
+     "extra": [
+      "plays",
+      "a"
+     ]
+    },
+    {
+     "t": "speak",
+     "a": "He’s skating."
+    },
+    {
+     "t": "speak",
+     "a": "I’m swimming in the sea."
+    }
+   ]
+  },
+  {
+   "id": "u2-seasons",
+   "e": "🌞",
+   "art": "a2",
+   "title": "Seasons",
+   "cz": "Roční období. A na Zélandu je to obráceně!",
+   "intro": "<p>Rok má 4 roční období. Pozor: když je u nás v prosinci zima, na Novém Zélandu je <b>léto</b>!</p>",
+   "words": [
+    [
+     "☀️",
+     "summer",
+     "léto"
+    ],
+    [
+     "🍂",
+     "autumn",
+     "podzim"
+    ],
+    [
+     "⛄",
+     "winter",
+     "zima"
+    ],
+    [
+     "🌷",
+     "spring",
+     "jaro"
+    ],
+    [
+     "🥵",
+     "hot and sunny",
+     "horko a slunečno"
+    ],
+    [
+     "🥶",
+     "cold and snowy",
+     "zima a sníh"
+    ],
+    [
+     "🌬️",
+     "windy",
+     "větrno"
+    ],
+    [
+     "🌧️",
+     "warm and rainy",
+     "teplo a deštivo"
+    ]
+   ],
+   "ex": [
+    {
+     "t": "pair",
+     "q": "Spoj obrázek s ročním obdobím.",
+     "pairs": [
+      [
+       "☀️",
+       "summer"
+      ],
+      [
+       "🍂",
+       "autumn"
+      ],
+      [
+       "⛄",
+       "winter"
+      ],
+      [
+       "🌷",
+       "spring"
+      ]
+     ]
+    },
+    {
+     "t": "mc",
+     "q": "It’s cold and snowy. Which season is it?",
+     "opts": [
+      "winter",
+      "summer",
+      "spring"
+     ],
+     "a": "winter",
+     "say": "It’s cold and snowy."
+    },
+    {
+     "t": "listen",
+     "say": "autumn",
+     "cz": "podzim",
+     "opts": [
+      "autumn",
+      "summer",
+      "winter"
+     ],
+     "a": "autumn"
+    },
+    {
+     "t": "gap",
+     "s": "It’s hot and sunny. I’m wearing ___.",
+     "opts": [
+      "sandals",
+      "boots",
+      "gloves"
+     ],
+     "a": "sandals"
+    },
+    {
+     "t": "gap",
+     "s": "It’s rainy. I’m wearing ___.",
+     "opts": [
+      "a raincoat",
+      "a swimsuit",
+      "sunglasses"
+     ],
+     "a": "a raincoat"
+    },
+    {
+     "t": "mc",
+     "q": "V prosinci je v Česku zima. Co je v prosinci na Novém Zélandu?",
+     "opts": [
+      "summer",
+      "winter",
+      "autumn"
+     ],
+     "a": "summer",
+     "more": "Nový Zéland je na druhé straně Země. Když u nás padá sníh, tam se lidi koupou v moři."
+    },
+    {
+     "t": "build",
+     "cz": "Na Zélandu je léto.",
+     "a": "It’s summer in New Zealand.",
+     "extra": [
+      "winter",
+      "is"
+     ]
+    },
+    {
+     "t": "mc",
+     "q": "Zélandské Vánoce: co si vezmeš na pláž?",
+     "opts": [
+      "a swimsuit and sunglasses",
+      "a woolly hat and gloves",
+      "a scarf and boots"
+     ],
+     "a": "a swimsuit and sunglasses"
+    },
+    {
+     "t": "speak",
+     "a": "It’s winter at home. It’s summer in New Zealand."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "u2-sounds",
+   "e": "🗣️",
+   "title": "Sounds: s and sh",
+   "cz": "Výslovnost: s a sh (š)",
+   "ex": [
+    {
+     "t": "listen",
+     "say": "sandals",
+     "cz": "sandály",
+     "opts": [
+      "sandals",
+      "shoes",
+      "shorts"
+     ],
+     "a": "sandals"
+    },
+    {
+     "t": "listen",
+     "say": "shorts",
+     "cz": "kraťasy",
+     "opts": [
+      "shorts",
+      "scarf",
+      "swimsuit"
+     ],
+     "a": "shorts"
+    },
+    {
+     "t": "speak",
+     "a": "Sam is wearing a scarf and sandals."
+    },
+    {
+     "t": "speak",
+     "a": "Sharon is wearing shoes and shorts."
+    },
+    {
+     "t": "dict",
+     "a": "She’s wearing a swimsuit."
+    },
+    {
+     "t": "dict",
+     "a": "He’s wearing shorts."
+    }
+   ]
+  }
+ ],
+ "dialogs": [
+  {
+   "id": "u2-d1",
+   "title": "Packing for New Zealand",
+   "cz": "Balíme na Nový Zéland",
+   "people": [
+    "Max",
+    "Ella"
+   ],
+   "lines": [
+    {
+     "who": "Max",
+     "en": "Hi, Ella! What are you doing?",
+     "cz": "Ahoj, Ello! Co děláš?"
+    },
+    {
+     "who": "Ella",
+     "en": "I’m packing my bag. We’re going to New Zealand!",
+     "cz": "Balím si tašku. Jedeme na Nový Zéland!"
+    },
+    {
+     "who": "Max",
+     "en": "But it’s winter. It’s cold and snowy.",
+     "cz": "Ale je zima. Je chladno a sněží."
+    },
+    {
+     "who": "Ella",
+     "en": "Not in New Zealand. It’s summer there!",
+     "cz": "Na Novém Zélandu ne. Tam je léto!"
+    },
+    {
+     "who": "Max",
+     "en": "Wow! So what are you packing?",
+     "cz": "Páni! Tak co si balíš?"
+    },
+    {
+     "who": "Ella",
+     "en": "My swimsuit, my sandals and my sunglasses.",
+     "cz": "Plavky, sandály a sluneční brýle."
+    },
+    {
+     "who": "Max",
+     "en": "Are you packing a woolly hat?",
+     "cz": "Balíš si i kulicha?"
+    },
+    {
+     "who": "Ella",
+     "en": "Yes, I am. It’s cold in the mountains.",
+     "cz": "Ano. Na horách je zima."
+    },
+    {
+     "who": "Max",
+     "en": "And what’s your dad doing?",
+     "cz": "A co dělá tvůj táta?"
+    },
+    {
+     "who": "Ella",
+     "en": "He’s sleeping on the sofa!",
+     "cz": "Spí na gauči!"
+    }
+   ],
+   "qs": [
+    {
+     "q": "What’s Ella doing?",
+     "opts": [
+      "She’s packing her bag.",
+      "She’s skating.",
+      "She’s sleeping."
+     ],
+     "a": "She’s packing her bag.",
+     "line": 1
+    },
+    {
+     "q": "Which season is it in New Zealand?",
+     "opts": [
+      "summer",
+      "winter",
+      "autumn"
+     ],
+     "a": "summer",
+     "line": 3
+    },
+    {
+     "q": "Why is Ella packing a woolly hat?",
+     "opts": [
+      "It’s cold in the mountains.",
+      "It’s her birthday.",
+      "It’s hot and sunny."
+     ],
+     "a": "It’s cold in the mountains.",
+     "line": 7
+    },
+    {
+     "q": "What’s her dad doing?",
+     "opts": [
+      "He’s sleeping on the sofa.",
+      "He’s packing.",
+      "He’s swimming."
+     ],
+     "a": "He’s sleeping on the sofa.",
+     "line": 9
+    }
+   ]
+  }
+ ],
+ "readings": [
+  {
+   "id": "u2-r1",
+   "title": "A Kiwi Christmas",
+   "cz": "Vánoce na Novém Zélandu",
+   "subject": "vlastivěda",
+   "paragraphs": [
+    {
+     "en": "In New Zealand, Christmas is in summer. It’s hot and sunny.",
+     "cz": "Na Novém Zélandu jsou Vánoce v létě. Je horko a slunečno."
+    },
+    {
+     "en": "People aren’t wearing woolly hats and gloves. They’re wearing T-shirts, shorts and sunglasses.",
+     "cz": "Lidi nemají na sobě kulichy a rukavice. Mají trička, kraťasy a sluneční brýle."
+    },
+    {
+     "en": "Many families go to the beach. Children are swimming in the sea and playing cricket on the sand.",
+     "cz": "Spousta rodin jede k moři. Děti se koupou v moři a hrají na písku kriket."
+    },
+    {
+     "en": "Look! Father Christmas is wearing red shorts. He’s surfing!",
+     "cz": "Podívej! Santa má na sobě červené kraťasy. Surfuje!"
+    }
+   ],
+   "glossary": [
+    [
+     "Christmas",
+     "Vánoce"
+    ],
+    [
+     "people",
+     "lidé"
+    ],
+    [
+     "many",
+     "hodně, mnoho"
+    ],
+    [
+     "family",
+     "rodina"
+    ],
+    [
+     "beach",
+     "pláž"
+    ],
+    [
+     "sea",
+     "moře"
+    ],
+    [
+     "cricket",
+     "kriket (hra s pálkou a míčkem)"
+    ],
+    [
+     "sand",
+     "písek"
+    ],
+    [
+     "Father Christmas",
+     "Santa, Ježíšek"
+    ],
+    [
+     "surfing",
+     "surfuje"
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Is Christmas in summer or in winter in New Zealand?",
+     "opts": [
+      "in summer",
+      "in winter"
+     ],
+     "a": "in summer"
+    },
+    {
+     "q": "What are people wearing?",
+     "opts": [
+      "T-shirts, shorts and sunglasses",
+      "woolly hats and gloves",
+      "raincoats and boots"
+     ],
+     "a": "T-shirts, shorts and sunglasses"
+    },
+    {
+     "q": "What’s Father Christmas doing?",
+     "opts": [
+      "He’s surfing.",
+      "He’s skating.",
+      "He’s sleeping."
+     ],
+     "a": "He’s surfing."
+    }
+   ],
+   "think": "Co si na Vánoce na Zélandu vezmeš na sebe ty? Řekni to anglicky: I’m wearing…"
+  }
+ ],
+ "writing": [
+  {
+   "id": "u2-w1",
+   "title": "What am I wearing?",
+   "e": "👕",
+   "task": "Write what you are wearing today.",
+   "cz": "Napiš anglicky, co máš dnes na sobě. Třeba: I’m wearing blue jeans and a green T-shirt.",
+   "placeholder": "I’m wearing …",
+   "focus": "I’m wearing, barvy, a / bez a"
+  }
+ ],
+ "missions": [
+  {
+   "id": "u2-m1",
+   "where": "Kdekoli",
+   "cz": "Hra na hádanku: popiš anglicky, co má na sobě někdo z rodiny. Ostatní hádají, kdo to je. He’s wearing a blue T-shirt and sunglasses!"
+  },
+  {
+   "id": "u2-m2",
+   "where": "Letiště na Zélandu",
+   "cz": "Najdi člověka v letním oblečení a pošeptej tátovi anglicky, co má na sobě: She’s wearing shorts and sandals."
+  },
+  {
+   "id": "u2-m3",
+   "where": "Pláž",
+   "cz": "Co dělají lidi na pláži? Řekni anglicky aspoň 3 věty: He’s swimming. She’s running. They’re playing cricket."
+  }
+ ]
+}
