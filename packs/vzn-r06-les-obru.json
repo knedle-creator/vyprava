@@ -1,0 +1,178 @@
+{
+ "schema": 1,
+ "id": "vzn-r06-les-obru",
+ "course": "vzn",
+ "courseTitle": "Svět vzhůru nohama",
+ "lang": "cs",
+ "order": 6,
+ "version": 1,
+ "title": "Les obrů",
+ "cz": "Kauri, kapradiny vysoké jako stromy a neviditelný nepřítel",
+ "subjects": [
+  "přírodověda",
+  "matematika"
+ ],
+ "from": "2026-12-09",
+ "lessons": [
+  {
+   "id": "vznr6-kauri",
+   "e": "🌳",
+   "art": "a3",
+   "title": "Pán lesa",
+   "cz": "Strom Tāne Mahuta",
+   "intro": "<p>V lese Waipoua žije obr. Nemá ruce ani nohy, ale je starší než všechny hrady v Česku.</p><p class=\"cz\">Asi 6 minut.</p>",
+   "ex": [
+    {
+     "t": "tip",
+     "q": "Jak starý je asi největší strom kauri?",
+     "opts": [
+      "asi 100 let",
+      "asi 500 let",
+      "přes 1000 let",
+      "Netuším"
+     ],
+     "key": "kaurir",
+     "after": "Tip je uložený. Hned se dozvíš, jak to je."
+    },
+    {
+     "t": "info",
+     "html": "<h3>Tāne Mahuta</h3><p>Je vysoký asi <b>51 m</b>. Jeho kmen má obvod skoro <b>14 m</b>.</p><p>Je mu asi <b>1 500 let</b>. Přesně to ale neví nikdo, odhady jsou i přes 2 000 let.</p>",
+     "tip": "kaurir",
+     "tipok": [
+      "přes 1000 let"
+     ],
+     "ifok": "<p>Trefa! Je to opravdu prastarý obr.</p>",
+     "ifnot": "<p>Je mnohem starší:</p>"
+    },
+    {
+     "t": "num",
+     "q": "Kmen má obvod asi 14 m. Kolik kluků, z nichž každý obejme 1 m, ho obejme dohromady?",
+     "form": "int",
+     "a": [
+      14
+     ]
+    },
+    {
+     "t": "num",
+     "q": "Strom měří 51 m, to je 5 100 cm. Ty měříš asi 140 cm. Kolikrát by ses celý vešel nad sebe?",
+     "form": "int",
+     "a": [
+      36
+     ],
+     "why": "Vyděl 5 100 : 140. Pomůže odhad: 140 · 30 = 4 200, zbývá ještě kus."
+    },
+    {
+     "t": "info",
+     "html": "<h3>Neviditelný nepřítel</h3><p>Kauri zabíjí nemoc, která žije v <b>blátě</b>. Lidi ji nosí na botách z lesa do lesa.</p><p>Proto jsou u vstupu <b>čisticí stanice</b>: vydrhneš boty kartáčem a postříkáš je. A chodí se jen po stezce.</p>"
+    },
+    {
+     "t": "mc",
+     "q": "Proč si u lesa čistíš boty?",
+     "opts": [
+      "Aby se do lesa nedostala nemoc v blátě.",
+      "Aby se mi lépe šlo.",
+      "Kvůli hadům."
+     ],
+     "a": "Aby se do lesa nedostala nemoc v blátě.",
+     "more": "A hadi tu nejsou vůbec. To už víš z kapitoly o ptácích."
+    },
+    {
+     "t": "mc",
+     "q": "Proč se nechodí až ke kmeni?",
+     "opts": [
+      "Kauri má kořeny těsně pod zemí.",
+      "Strom kouše.",
+      "Je tam bahno."
+     ],
+     "a": "Kauri má kořeny těsně pod zemí."
+    }
+   ]
+  },
+  {
+   "id": "vznr6-kapradiny",
+   "e": "🌿",
+   "art": "a6",
+   "title": "Kapradiny jako stromy",
+   "cz": "Stříbrná kapradina, koru a weta",
+   "intro": "<p>V zélandském lese se budeš cítit jako v pravěku. Kapradiny tu rostou vysoké jako stromy.</p><p class=\"cz\">Asi 5 minut.</p>",
+   "ex": [
+    {
+     "t": "info",
+     "html": "<h3>Stříbrná kapradina</h3><p>Maorsky <b>ponga</b>. Vyroste až kolem 10 m a list je zespodu <b>stříbrný</b>.</p><p>Vypráví se, že lovci otáčeli listy stříbrnou stranou nahoru, aby v noci ve světle měsíce našli cestu zpátky. Přesně jako Bear Grylls!</p>"
+    },
+    {
+     "t": "mc",
+     "q": "Která strana listu je stříbrná?",
+     "opts": [
+      "spodní",
+      "horní"
+     ],
+     "a": "spodní"
+    },
+    {
+     "t": "info",
+     "html": "<h3>Koru</h3><p>Mladý list je stočený do spirály jako šnečí ulita. Maorsky se jmenuje <b>koru</b> a znamená nový život a růst. Uvidíš ho všude: na řezbách, tričkách i letadlech.</p>"
+    },
+    {
+     "t": "mc",
+     "q": "Jak vypadá koru?",
+     "opts": [
+      "stočený do spirály",
+      "jako hvězda",
+      "jako srdce"
+     ],
+     "a": "stočený do spirály"
+    },
+    {
+     "t": "info",
+     "html": "<h3>Weta</h3><p>V zélandském lese žije <b>weta</b>, obří hmyz podobný kobylce. Některé druhy patří k nejtěžšímu hmyzu na světě. Kousne jen tehdy, když ho mačkáš.</p>"
+    },
+    {
+     "t": "mc",
+     "q": "<b>Mýtus, nebo pravda?</b> Na Zélandu žijí jedovatí hadi.",
+     "opts": [
+      "Mýtus",
+      "Pravda"
+     ],
+     "a": "Mýtus",
+     "more": "Na souši tam nežije žádný had. Zato weta, gekoni a tuatara ano."
+    },
+    {
+     "t": "num",
+     "q": "Kapradina měří 10 m. Kolik metrů jí chybí do výšky Tāne Mahuty (51 m)?",
+     "form": "int",
+     "a": [
+      41
+     ]
+    }
+   ]
+  }
+ ],
+ "missions": [
+  {
+   "id": "vznr6-m1",
+   "where": "vstup do lesa",
+   "cz": "Buď strážce kauri: u čisticí stanice zkontroluj, jestli si všichni z rodiny vydrhli boty."
+  },
+  {
+   "id": "vznr6-m2",
+   "where": "les Waipoua",
+   "cz": "U Tāne Mahuty si lehni na lavičku nebo se zakloň a zkus odhadnout, kolik pater domu je strom vysoký."
+  },
+  {
+   "id": "vznr6-m3",
+   "where": "les s kapradinami",
+   "cz": "Najdi stříbrnou kapradinu a otoč list. Vyfoť obě strany."
+  },
+  {
+   "id": "vznr6-m4",
+   "where": "noční les",
+   "cz": "S baterkou hledej weta nebo gekona. Jen se dívej a fotit, do ruky nebrat."
+  },
+  {
+   "id": "vznr6-m5",
+   "where": "kdekoli",
+   "cz": "Najdi koru: na řezbě, minci, tričku nebo letadle. Nakresli ho do deníku."
+  }
+ ]
+}

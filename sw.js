@@ -1,6 +1,6 @@
 /* Service worker: díky němu appka funguje bez internetu.
    Když změníš kód nebo přidáš balíček, zvyš číslo VERZE, ať si telefon stáhne novou kopii. */
-const VERZE = 'robin-v14';
+const VERZE = 'robin-v15';
 // Robinova appka běží na stejném webu (knedle-creator.github.io), proto maže jen svoje staré kopie.
 const APP = VERZE.replace(/-v\d+$/, '');
 const ZAKLAD = [
@@ -60,7 +60,8 @@ self.addEventListener('activate', e => {
 // Nejdřív kopie z telefonu (rychlé a funguje offline), na pozadí se stáhne novější.
 self.addEventListener('fetch', e => {
   const req = e.request;
-  if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
+  // Tabata časovač (složka tabata/) má vlastní život: neukládat ho, ať je vždy čerstvý.
+  if (req.method !== 'GET' || new URL(req.url).origin !== location.origin || new URL(req.url).pathname.includes('/tabata/')) return;
   e.respondWith((async () => {
     const c = await caches.open(VERZE);
     const hit = await c.match(req, { ignoreSearch: true });

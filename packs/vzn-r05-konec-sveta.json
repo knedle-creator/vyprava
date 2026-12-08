@@ -1,0 +1,188 @@
+{
+ "schema": 1,
+ "id": "vzn-r05-konec-sveta",
+ "course": "vzn",
+ "courseTitle": "Svět vzhůru nohama",
+ "lang": "cs",
+ "order": 5,
+ "version": 1,
+ "title": "Na konci světa",
+ "cz": "Mys Reinga, obří duny a město na sopkách",
+ "subjects": [
+  "vlastivěda",
+  "přírodověda",
+  "matematika"
+ ],
+ "from": "2026-12-09",
+ "lessons": [
+  {
+   "id": "vznr5-mys",
+   "e": "🗼",
+   "art": "a2",
+   "title": "Kde se perou dvě moře",
+   "cz": "Mys Reinga a maják na konci země",
+   "intro": "<p>Na severním konci Zélandu stojí maják. Pod ním se perou dvě moře. A Maoři o tom místě vyprávějí tajemnou pověst.</p><p class=\"cz\">Asi 6 minut.</p>",
+   "ex": [
+    {
+     "t": "tip",
+     "q": "Na mysu se potkávají dvě moře. Co tam uvidíš?",
+     "opts": [
+      "Vlny, které do sebe narážejí",
+      "Zeď mezi moři",
+      "Nic, moře je přece jedno",
+      "Netuším"
+     ],
+     "key": "more2r",
+     "after": "Tip je uložený. Na konci lekce zjistíš, jestli ses trefil."
+    },
+    {
+     "t": "info",
+     "html": "<h3>Souboj moří</h3><p>Vlevo (na západě) je <b>Tasmanovo moře</b>. Vpravo (na východě) <b>Tichý oceán</b>.</p><p>Jejich proudy do sebe narážejí nad mělčinou. Vlny se tam tříští a pění jako ve vodní pračce.</p>"
+    },
+    {
+     "t": "mc",
+     "q": "Které moře je na západě?",
+     "opts": [
+      "Tasmanovo moře",
+      "Tichý oceán"
+     ],
+     "a": "Tasmanovo moře"
+    },
+    {
+     "t": "info",
+     "html": "<h3>Místo, odkud skáčou duše</h3><p>Maoři mys nazývají <b>Te Rerenga Wairua</b>. Věří, že sem po smrti přicházejí duše a po kořeni starého stromu sklouznou do moře.</p><p>Je to posvátné místo. Proto tam mluvíme potichu a <b>nejíme</b>.</p>"
+    },
+    {
+     "t": "mc",
+     "q": "Co na mysu Reinga dělat nebudeme?",
+     "opts": [
+      "jíst svačinu",
+      "koukat na maják",
+      "poslouchat vlny"
+     ],
+     "a": "jíst svačinu"
+    },
+    {
+     "t": "info",
+     "html": "<h3>Obří duny</h3><p>Kousek od mysu jsou <b>písečné duny Te Paki</b>, vysoké jako několikapatrový dům. Lidi z nich jezdí na prkně po písku jako na saních.</p><p>A je tam <b>Devadesátimílová pláž</b>. Jenže… ve skutečnosti měří asi 88 km, tedy jen kolem 55 mil.</p>"
+    },
+    {
+     "t": "mc",
+     "q": "<b>Mýtus, nebo pravda?</b> Devadesátimílová pláž má opravdu 90 mil.",
+     "opts": [
+      "Mýtus",
+      "Pravda"
+     ],
+     "a": "Mýtus",
+     "more": "Má jen asi 55 mil (88 km). Kdo ji pojmenoval, asi špatně počítal."
+    },
+    {
+     "t": "num",
+     "q": "Devadesátimílová pláž měří asi 88 km. Kdybys ušel 11 km za den, za kolik dní bys ji prošel?",
+     "form": "int",
+     "a": [
+      8
+     ]
+    },
+    {
+     "t": "info",
+     "html": "<h3>Jak to tam vypadá</h3><p>Žádná zeď ani dvě barvy. Uvidíš <b>pás bílé pěny</b> daleko od břehu, kde do sebe vlny narážejí.</p>",
+     "tip": "more2r",
+     "tipok": [
+      "Vlny, které do sebe narážejí"
+     ],
+     "ifok": "<p>Trefa! Uvažoval jsi jako opravdový průzkumník.</p>",
+     "ifnot": "<p>Dobrý tip. Skutečnost je tahle:</p>"
+    }
+   ]
+  },
+  {
+   "id": "vznr5-sopky",
+   "e": "🌋",
+   "art": "a5",
+   "title": "Město na sopkách",
+   "cz": "Auckland a nejmladší sopka Rangitoto",
+   "intro": "<p>Představ si město, kde stojí sopka skoro v každé čtvrti. To je Auckland.</p><p class=\"cz\">Asi 5 minut.</p>",
+   "ex": [
+    {
+     "t": "info",
+     "html": "<h3>Asi 50 sopek</h3><p>V Aucklandu je kolem <b>50 sopek</b>. Na některé se dá vylézt a z vrcholu je vidět celé město.</p><p>Nejmladší je ostrov <b>Rangitoto</b>. Vybuchl asi před <b>600 lety</b> a Maoři, kteří tu už žili, to viděli.</p>"
+    },
+    {
+     "t": "mc",
+     "q": "<b>Mýtus, nebo pravda?</b> Auckland je hlavní město Zélandu.",
+     "opts": [
+      "Mýtus",
+      "Pravda"
+     ],
+     "a": "Mýtus",
+     "more": "Hlavní město je Wellington. Auckland je největší."
+    },
+    {
+     "t": "num",
+     "q": "Rangitoto vybuchlo asi před 600 lety. Kolik je to století?",
+     "form": "int",
+     "a": [
+      6
+     ]
+    },
+    {
+     "t": "num",
+     "q": "Rangitoto je vysoké 260 m. Naše hora Praděd má asi 1 490 m. O kolik metrů je Praděd vyšší?",
+     "form": "int",
+     "a": [
+      1230
+     ]
+    },
+    {
+     "t": "mc",
+     "q": "Co si vezmeš na výlet na sopku?",
+     "opts": [
+      "vodu, klobouk a krém",
+      "jen plavky",
+      "zimní bundu"
+     ],
+     "a": "vodu, klobouk a krém",
+     "more": "Na sopce není stín a zélandské slunce pálí víc než u nás."
+    },
+    {
+     "t": "mc",
+     "q": "Proč na Zélandu pálí slunce víc?",
+     "opts": [
+      "UV záření je tam silnější.",
+      "Slunce je tam větší.",
+      "Je tam pořád léto."
+     ],
+     "a": "UV záření je tam silnější."
+    }
+   ]
+  }
+ ],
+ "missions": [
+  {
+   "id": "vznr5-m1",
+   "where": "mys Reinga",
+   "cz": "Najdi pás pěny, kde se perou dvě moře. Ukaž rodičům, které moře je které."
+  },
+  {
+   "id": "vznr5-m2",
+   "where": "maják",
+   "cz": "Na rozcestníku u majáku najdi, jak daleko je to do Londýna a na jižní pól. Zapiš si to a odhadni, kolik by to bylo do Prahy."
+  },
+  {
+   "id": "vznr5-m3",
+   "where": "duny Te Paki",
+   "cz": "Sjeď dunu na prkně a změř, kolik kroků má duna od vrchu dolů."
+  },
+  {
+   "id": "vznr5-m4",
+   "where": "Auckland",
+   "cz": "Vylez na sopku a spočítej, kolik dalších sopek vidíš."
+  },
+  {
+   "id": "vznr5-m5",
+   "where": "pláž",
+   "cz": "Najdi na pláži 3 věci, které moře vyplavilo. Vyfoť je a nech je na pláži pro další objevitele."
+  }
+ ]
+}
